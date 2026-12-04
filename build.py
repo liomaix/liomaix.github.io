@@ -142,10 +142,11 @@ PREPRINTS = [
     entry("Climate-vulnerable firms, credit supply, and cascading failures: an agent-based model",
           "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6879501",
           f"{ME}. SSRN 6879501, 2026. Submitted to <em>Economic Modelling</em>.", ("climate",), "Preprint"),
-    entry("Modeling the impact of climate transition on real estate prices", "https://arxiv.org/abs/2408.02339",
-          f"{ME}. arXiv:2408.02339, 2024. Submitted to <em>Journal of Climate Finance</em>.", ("climate",), "Preprint"),
 ]
 JOURNAL = [
+    entry("Modelling the impact of Climate transition on real estate prices",
+          "https://doi.org/10.1016/j.jclimf.2026.100103",
+          f"{ME}. <em>Journal of Climate Finance</em>, 1–14, 2026.", ("climate",)),
     entry("A stochastic SIR model for cyber contagion: application to granular growth of firms and to insurance portfolio",
           "https://doi.org/10.1080/03461238.2026.2734133",
           f"C. Hillairet, O. Lopez, {ME}. <em>Scandinavian Actuarial Journal</em>, 1–34, 2026.", ("cyber",)),
@@ -185,11 +186,15 @@ def talk(name, url, dates, title, place, slides=None, cancelled=False):
 CYB = "A stochastic SIR model for cyber contagion: from granular growth of firms to insurance portfolio"
 TALKS = {
     "Upcoming": [
+        
+    ],
+    "2026": [
+        talk("Research in Options 2026", "https://eventos.fgv.br/research-options-2026",
+             "2–6 December 2026", "A major–minor MFG with common jumps and impulse control for optimal cybersecurity investment",
+             "Rio de Janeiro, Brazil"),
         talk("Mathematical Advances on Emerging Risks 2026", "https://thomaspeyrat.github.io/Merida_2026.github.io/index.html",
              "3–6 November 2026", "A major–minor MFG with common jumps and impulse control for optimal cybersecurity investment",
              "Mexico City, Mexico"),
-    ],
-    "2026": [
         talk("7th European Actuarial Journal Conference", "https://www.eaj2026istanbul.org/", "9–11 September", CYB,
              "Istanbul, Turkey", "7th_EAJ_Conference_Sopgoui.pdf"),
         talk("CEMRACS 2026", "https://cemracs2026.math.cnrs.fr/en/", "20 July – 14 August",
@@ -267,14 +272,14 @@ TALKS = {
 
 # ---------------------------------------------------------------- news
 NEWS = [
+    ("Dec 2026", "cyber", 'Presented our Major-Minor MFG for Cyber at <a href="https://eventos.fgv.br/research-options-2026">Research in Options 2026</a> in Rio de Janeiro.'),
+    ("2026", "climate", 'Published in <em>Journal of Climate Finance</em>: <a href="https://www.sciencedirect.com/science/article/pii/S2949728026000234">Modeling the impact of climate transition on real estate prices</a>.'),
+    ("Nov 2026", "cyber", 'Presented our Major-Minor MFG for Cyber at <a href="https://thomaspeyrat.github.io/Merida_2026.github.io/index.html">Mathematical Advances on Emerging Risks 2026</a> in Mérida, Mexico.'),
     ("Nov 2026", "cyber", 'Upcoming talk at <a href="https://thomaspeyrat.github.io/Merida_2026.github.io/index.html">Mathematical Advances on Emerging Risks 2026</a> in Mexico City, on a major–minor mean-field game for optimal cybersecurity investment.'),
     ("Sep 2026", "cyber", 'Our paper with Caroline Hillairet and Olivier Lopez, <a href="https://doi.org/10.1080/03461238.2026.2734133">A stochastic SIR model for cyber contagion</a>, is published in the <em>Scandinavian Actuarial Journal</em>.'),
     ("Sep 2026", "cyber", 'Presented our cyber-contagion SIR model at the <a href="https://www.eaj2026istanbul.org/">7th European Actuarial Journal Conference</a> in Istanbul (<a href="files/7th_EAJ_Conference_Sopgoui.pdf">slides</a>).'),
     ("Jul 2026", "climate", 'Joined <a href="https://cemracs2026.math.cnrs.fr/en/">CEMRACS 2026</a> at CIRM Marseille to build a dynamic top-down model for losses under climate, credit and market risks.'),
-    ("Mar 2026", "cyber", 'New preprint with Caroline Hillairet and Olivier Lopez: <a href="https://hal.science/hal-05555552v1">A stochastic SIR model for cyber contagion</a>.'),
-    ("2026", "climate", 'New preprint: <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6879501">Climate-vulnerable firms, credit supply, and cascading failures: an agent-based model</a>.'),
-    ("2025", "climate", 'Published in <em>Quantitative Finance</em>: <a href="https://doi.org/10.1080/14697688.2025.2577121">Impact of the carbon price on credit portfolio’s loss with stochastic collateral</a>.'),
-]
+ ]
 
 ICON = {
     "research": '<path d="M4 26 L10 22 L10 15 L16 13 L21 14 L21 7 L28 5"/><path d="M4 28 H28"/>',
